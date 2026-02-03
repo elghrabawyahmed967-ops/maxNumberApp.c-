@@ -1,0 +1,25 @@
+namespace maxNumberApp
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Enter Num1 : ");
+            double num1 = double.Parse(Console.ReadLine());
+
+
+            Console.Write("Enter Num2 : ");
+            double num2 = double.Parse(Console.ReadLine());
+
+
+            double max = Math.Max(num1, num2);
+            Console.WriteLine("The max number is : " + max);
+
+
+            Console.WriteLine("press any key to exit");
+            Console.ReadKey();
+
+
+        }
+    }
+}
